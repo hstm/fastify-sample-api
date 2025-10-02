@@ -1,6 +1,6 @@
 # Fastify API starter
 
-A production-ready REST API built with Fastify, TypeScript, Prisma, and PostgreSQL. Features API key authentication, health monitoring, and comprehensive test coverage.
+A production-ready REST API built with [Fastify](https://fastify.dev/), TypeScript, [Prisma](https://www.prisma.io/), and [PostgreSQL](https://www.postgresql.org/). Features API key authentication, health monitoring, and comprehensive test coverage.
 
 ## Tech Stack
 
